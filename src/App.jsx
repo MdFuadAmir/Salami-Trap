@@ -53,7 +53,6 @@ const FunnyProposalPro = () => {
     },
   ];
 
-
   // 🔥 SAFE MOVE (NO overlap)
   const moveNo = () => {
     setTimeout(() => {
@@ -130,7 +129,7 @@ const FunnyProposalPro = () => {
             animate={{ opacity: 1, scale: 1 }}
             className="w-44 h-44 mx-auto mb-4 rounded-xl shadow-lg"
           />
-          <h1 className="text-xl md:text-2xl font-bold mb-8 text-white">
+          <h1 className="text-xl md:text-2xl font-bold mb-8 text-white bg-black/60 p-6 rounded-2xl">
             {questions[step].text}
           </h1>
 
@@ -172,7 +171,9 @@ const FunnyProposalPro = () => {
           animate={{ scale: 1 }}
           className="text-center z-10"
         >
-          <h1 className="text-3xl text-white mb-6 animate-bounce">so Send Me Your Number</h1>
+          <h1 className="text-3xl text-white mb-6 animate-bounce">
+            তাহলে… গল্পটা এখানেই শেষ না, তাই তো? 💭
+          </h1>
 
           <button
             onClick={handleShare}
@@ -182,6 +183,7 @@ const FunnyProposalPro = () => {
           </button>
         </motion.div>
       )}
+      
     </div>
   );
 };
