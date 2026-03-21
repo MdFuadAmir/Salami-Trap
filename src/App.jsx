@@ -2,57 +2,56 @@ import { useState } from "react";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 import confetti from "canvas-confetti";
-import background from "../src/assets/background.jpg";
+// import background from "../src/assets/background.jpg";
 
-import gif1 from "../src/assets/1.gif";
-import gif2 from "../src/assets/2.gif";
+import gif1 from "../src/assets/5.gif";
+import gif2 from "../src/assets/Thinking.gif";
 import gif3 from "../src/assets/3.gif";
-import gif4 from "../src/assets/4.gif";
-import gif5 from "../src/assets/5.gif";
-import gif6 from "../src/assets/6.gif";
+import gif4 from "../src/assets/working.gif";
+import gif5 from "../src/assets/6.gif";
+import gif6 from "../src/assets/love.gif";
 const FunnyProposalPro = () => {
   const [step, setStep] = useState(0);
   const [pos, setPos] = useState({ x: 0, y: 0, moved: false });
 
   const questions = [
     {
-      text: "এই ঈদে তুমি সালামি নিতে বেশি পছন্দ করো, নাকি দরমোহর? 😏",
-      yes: "দরমোহর 😌",
-      no: "সালামি 😈",
+      text: "ঈদের দিন তুই আগে সালামি খুঁজিস, না আগে খাওয়ার খুঁজিস? 😏",
+      yes: "সালামি 😈",
+      no: "খাওয়া 🍗",
       gif: gif1,
     },
     {
-      text: "যদি কেউ তোমাকে একটু special ভাবে, সেটা কি খারাপ লাগবে? 😊",
-      yes: "না ❤️",
-      no: "লাগবে 😈",
+      text: "কেউ যদি সালামি দিতে ভুলে যায়… তুই কি remind করিস? 😂",
+      yes: "হুম 😏",
+      no: "না 😇",
       gif: gif2,
     },
     {
-      text: "ধরো কেউ তোমার জন্য আলাদা করে সালামি জমায়... তুমি কি হাসবে? 😄",
-      yes: "হাসবো 😄",
-      no: "হাসবো না 😈",
+      text: "তুই কি আগে থেকেই plan করে রাখিস কার কাছে কত পাবে? 🤔",
+      yes: "হুম 😎",
+      no: "না 😇",
       gif: gif3,
     },
     {
-      text: "যদি সেই মানুষটা তোমাকে গুরুত্ব দেয়... সেটা কি accept করা যায়? 💭",
-      yes: "হয়তো 😊",
-      no: "না 😈",
+      text: "একই বাসায় ২ বার গেলে আবার সালামি নেওয়ার চেষ্টা করিস? 😈",
+      yes: "কখনো কখনো 😏",
+      no: "না 😇",
       gif: gif4,
     },
     {
-      text: "ধরো সে তোমার সাথে future ভাবতে চায়... তুমি কি শুনবে? 💍",
-      yes: "শুনবো 😳",
-      no: "শুনবো না 😈",
+      text: "তুই কি ছোটদের থেকেও সালামি নেওয়ার চিন্তা করিস? 😂",
+      yes: "হুম 😈",
+      no: "না 😇",
       gif: gif5,
     },
     {
-      text: "তাহলে... যদি আমি সেই মানুষটা হই? 😌",
-      yes: "হুম 😳",
-      no: "অসম্ভব 😈",
+      text: "সত্যি বল… সালামির জন্য extra sweet behave করিস? 😏",
+      yes: "হ্যাঁ 😳",
+      no: "না 😇",
       gif: gif6,
     },
   ];
-
   // 🔥 SAFE MOVE (NO overlap)
   const moveNo = () => {
     setTimeout(() => {
@@ -96,7 +95,7 @@ const FunnyProposalPro = () => {
   };
 
   const handleShare = () => {
-    const text = "💖 তুমি কি আমার proposal accept করবা না? 😏";
+    const text = "সব plan ধরা পড়ে গেছে!";
 
     window.open(
       `https://wa.me/?text=${encodeURIComponent(
@@ -106,10 +105,12 @@ const FunnyProposalPro = () => {
   };
 
   return (
-    <div
-      className="relative w-full h-screen flex items-center justify-center text-white bg-cover bg-center overflow-hidden"
-      style={{ backgroundImage: `url(${background})` }}
-    >
+    // <div
+    //   className="relative w-full h-screen flex items-center justify-center text-white bg-cover bg-center overflow-hidden bg-linear-to-br from-gray-900 via-gray-800 to-gray-700"
+    //   // style={{ backgroundImage: `url(${background})` }}
+    // >
+
+    <div className="relative w-full h-screen flex items-center justify-center text-white overflow-hidden bg-linear-to-br from-purple-900 via-pink-800 to-red-700 animate-gradient">
       {/* overlay */}
       <div className="absolute inset-0 bg-black/50"></div>
 
@@ -151,7 +152,7 @@ const FunnyProposalPro = () => {
               style={
                 pos.moved
                   ? {
-                      position: "fixed", // 🔥 important fix
+                      position: "fixed",
                       top: pos.y,
                       left: pos.x,
                     }
@@ -172,7 +173,7 @@ const FunnyProposalPro = () => {
           className="text-center z-10"
         >
           <h1 className="text-3xl text-white mb-6 animate-bounce">
-            তাহলে… গল্পটা এখানেই শেষ না, তাই তো? 💭
+            তুমি একজন “Professional Salami Hunter 😈{" "}
           </h1>
 
           <button
@@ -183,7 +184,6 @@ const FunnyProposalPro = () => {
           </button>
         </motion.div>
       )}
-      
     </div>
   );
 };
